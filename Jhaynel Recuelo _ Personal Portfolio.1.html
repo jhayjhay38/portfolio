@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<!-- saved from url=(0102)file:///C:/Users/Jhaynel%20Recuelo/OneDrive/Pictures/Jhaynel%20Recuelo%20_%20Personal%20Portfolio.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jhaynel Recuelo | Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f4f6fb;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* HEADER */
+        header {
+            background: #101827;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h2 {
+            color: #55b8ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #55b8ff;
+        }
+
+        section {
+            padding: 75px 10%;
+        }
+
+        /* HOME */
+        .home {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 35px;
+            background: linear-gradient(135deg, #101827, #243b65);
+            color: white;
+        }
+
+        .home-text {
+            max-width: 650px;
+        }
+
+        .home h1 {
+            font-size: 45px;
+            margin: 15px 0;
+        }
+
+        .home h1 span {
+            color: #55b8ff;
+        }
+
+        .home h3 {
+            color: #9bd7ff;
+        }
+
+        .home p {
+            font-size: 17px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #55b8ff;
+            color: #101827;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        .profile {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            border: 5px solid #55b8ff;
+            object-fit: cover;
+        }
+
+        /* HEADINGS */
+        .heading {
+            text-align: center;
+            color: #1b3155;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        /* ABOUT */
+        .about-content {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px #00000012;
+        }
+
+        .about-content p {
+            margin-bottom: 15px;
+        }
+
+        .info {
+            margin-top: 20px;
+        }
+
+        /* SKILLS AND EDUCATION */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px #00000012;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card h3 {
+            color: #1769aa;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            font-size: 15px;
+        }
+
+        /* CONTACT */
+        .contact {
+            background: #e8f1fc;
+        }
+
+        .contact-box {
+            background: white;
+            max-width: 650px;
+            margin: auto;
+            padding: 35px;
+            text-align: center;
+            border-radius: 15px;
+        }
+
+        .contact-box p {
+            margin: 15px 0;
+        }
+
+        .contact-box a {
+            color: #1769aa;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #101827;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media(max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 13px;
+            }
+
+            .home {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding-top: 60px;
+            }
+
+            .home h1 {
+                font-size: 32px;
+            }
+
+            .profile {
+                width: 190px;
+                height: 190px;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <h2>Jhaynel R.</h2>
+
+    <nav>
+        <a href="http://localhost:63342/JhaynelRecueloPortfolio/website/index.html?_ijt=2hrhijtmdf99rg9ivc9s21ualn&amp;_ij_reload=RELOAD_ON_SAVE#home">Home</a>
+        <a href="http://localhost:63342/JhaynelRecueloPortfolio/website/index.html?_ijt=2hrhijtmdf99rg9ivc9s21ualn&amp;_ij_reload=RELOAD_ON_SAVE#about">About</a>
+        <a href="http://localhost:63342/JhaynelRecueloPortfolio/website/index.html?_ijt=2hrhijtmdf99rg9ivc9s21ualn&amp;_ij_reload=RELOAD_ON_SAVE#skills">Skills</a>
+        <a href="http://localhost:63342/JhaynelRecueloPortfolio/website/index.html?_ijt=2hrhijtmdf99rg9ivc9s21ualn&amp;_ij_reload=RELOAD_ON_SAVE#education">Education</a>
+        <a href="http://localhost:63342/JhaynelRecueloPortfolio/website/index.html?_ijt=2hrhijtmdf99rg9ivc9s21ualn&amp;_ij_reload=RELOAD_ON_SAVE#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HOME SECTION -->
+<section class="home" id="home">
+
+    <div class="home-text">
+
+        <h3>Hello! Welcome to My Portfolio</h3>
+
+        <h1>I'm <span>Jhaynel Recuelo</span></h1>
+
+        <h3>BS Mechatronics Student</h3>
+
+        <p>
+            I am a motivated and hardworking student from
+            Cebu Technological University – Danao Campus.
+            I am passionate about technology, electronics,
+            engineering, and learning new technical skills.
+            Welcome to my personal portfolio where you can
+            learn more about my background, skills, and experiences.
+        </p>
+
+        <a href="http://localhost:63342/JhaynelRecueloPortfolio/website/index.html?_ijt=2hrhijtmdf99rg9ivc9s21ualn&amp;_ij_reload=RELOAD_ON_SAVE#about" class="btn">Discover More</a>
+
+    </div>
+
+    <img src="./Jhaynel Recuelo _ Personal Portfolio_files/profile" alt="Jhaynel Recuelo" class="profile">
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section id="about">
+
+    <h2 class="heading">Who Am I?</h2>
+
+    <div class="about-content">
+
+        <p>
+            I am Jhaynel Recuelo, a Bachelor of Science in
+            Mechatronics student at Cebu Technological University
+            – Danao Campus. I consider myself a responsible,
+            hardworking, and dedicated individual who is always
+            willing to learn and improve.
+        </p>
+
+        <p>
+            As a Mechatronics student, I am interested in
+            electronics, mechanical systems, robotics,
+            automation, programming, and modern technology.
+            I enjoy understanding how machines and electronic
+            devices work and how they can be used to make
+            everyday tasks easier and more efficient.
+        </p>
+
+        <p>
+            I also have NC II certification in Soldering,
+            which provides me with technical knowledge and
+            practical skills related to electronic connections
+            and components. My work experience as a Support
+            Technician has also given me an opportunity to
+            gain experience in a technical working environment.
+        </p>
+
+        <p>
+            I believe that every experience is an opportunity
+            to grow. My goal is to continue developing my
+            technical abilities, gain more knowledge, and
+            become a competent professional in the field
+            of Mechatronics and Engineering.
+        </p>
+
+        <div class="info">
+
+            <h3>Personal Information</h3>
+
+            <p><b>Name:</b> Jhaynel Recuelo</p>
+
+            <p><b>Degree:</b> Bachelor of Science in Mechatronics</p>
+
+            <p><b>Status:</b> Student</p>
+
+            <p><b>Institution:</b> CTU – Danao Campus</p>
+
+            <p><b>Interests:</b> Electronics, Robotics, Automation,
+                Programming, Mechanical Systems, and Technology.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+<section id="skills">
+
+    <h2 class="heading">My Skills</h2>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h3>NC II Soldering</h3>
+
+            <p>
+                Knowledge and practical skills in soldering
+                electronic components, making electrical
+                connections, and handling basic soldering tasks.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Technical Skills</h3>
+
+            <p>
+                Interested in electronics, electrical systems,
+                mechanical components, and troubleshooting.
+                Continuously developing technical knowledge.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Problem Solving</h3>
+
+            <p>
+                Willing to analyze problems, understand
+                technical situations, and find appropriate
+                solutions through learning and practice.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Teamwork</h3>
+
+            <p>
+                Able to cooperate with others, share ideas,
+                communicate effectively, and contribute
+                to achieving common goals.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Time Management</h3>
+
+            <p>
+                Values punctuality, discipline, organization,
+                and completing assigned responsibilities
+                on time.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Willingness to Learn</h3>
+
+            <p>
+                Always open to new experiences, challenges,
+                and opportunities to improve personal
+                and professional abilities.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION SECTION -->
+<section id="education">
+
+    <h2 class="heading">My Background</h2>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h3>Education</h3>
+
+            <p><b>Bachelor of Science in Mechatronics</b></p>
+
+            <p>Cebu Technological University</p>
+
+            <p>Danao Campus</p>
+
+            <p>
+                Currently pursuing a degree focused on
+                mechanical, electrical, electronic,
+                and automated systems.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Training and Certification</h3>
+
+            <p><b>NC II Soldering</b></p>
+
+            <p>Technical Education and Skills Development Authority</p>
+
+            <p>
+                Technical training focused on soldering
+                skills and electronic component connections.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Work Experience</h3>
+
+            <p><b>Support Technician</b></p>
+
+            <p>Mitsumi – Sabang, Danao City, Cebu</p>
+
+            <p>
+                Gained experience in a technical working
+                environment and developed knowledge of
+                workplace responsibilities, teamwork,
+                and technical operations.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+
+    <h2 class="heading">Let's Connect!</h2>
+
+    <div class="contact-box">
+
+        <h3>Contact Me</h3>
+
+        <p>
+            Thank you for visiting my personal portfolio!
+            If you are interested in connecting, sharing ideas,
+            or learning more about my background and experiences,
+            feel free to contact me.
+        </p>
+
+        <p><b>Email Address:</b></p>
+
+        <p>
+            <a href="mailto:jhaynelrecuelo27@gmail.com">
+                jhaynelrecuelo27@gmail.com
+            </a>
+        </p>
+
+        <a href="mailto:jhaynelrecuelo27@gmail.com" class="btn">Send Me an Email</a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <p>© 2026 Jhaynel Recuelo. All Rights Reserved.</p>
+
+    <p>Personal Portfolio | BS Mechatronics Student</p>
+
+</footer>
+
+
+
+
+
+<script>
+(function() {
+  var ws = new WebSocket('ws://' + window.location.host + 
+             '/jb-server-page?reloadMode=RELOAD_ON_SAVE&'+
+             'referrer=' + encodeURIComponent(window.location.pathname));
+  ws.onmessage = function (msg) {
+      if (msg.data === 'reload') {
+          window.location.reload();
+      }
+      if (msg.data.startsWith('update-css ')) {
+          var messageId = msg.data.substring(11);
+          var links = document.getElementsByTagName('link');
+          for (var i = 0; i < links.length; i++) {
+              var link = links[i];
+              if (link.rel !== 'stylesheet') continue;
+              var clonedLink = link.cloneNode(true);
+              var newHref = link.href.replace(/(&|\?)jbUpdateLinksId=\d+/, "$1jbUpdateLinksId=" + messageId);
+              if (newHref !== link.href) {
+                clonedLink.href = newHref;
+              }
+              else {
+                var indexOfQuest = newHref.indexOf('?');
+                if (indexOfQuest >= 0) {
+                  // to support ?foo#hash 
+                  clonedLink.href = newHref.substring(0, indexOfQuest + 1) + 'jbUpdateLinksId=' + messageId + '&' + 
+                                    newHref.substring(indexOfQuest + 1);
+                }
+                else {
+                  clonedLink.href += '?' + 'jbUpdateLinksId=' + messageId;
+                }
+              }
+              link.replaceWith(clonedLink);
+          }
+      }
+  };
+})();
+</script></body></html>

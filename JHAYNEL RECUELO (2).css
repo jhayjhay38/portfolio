@@ -1,0 +1,145 @@
+
+/* GENERAL STYLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #071b3a;
+    color: white;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    background-color: #041329;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #55b8ff;
+}
+
+/* SECTIONS */
+section {
+    min-height: 100vh;
+    padding: 100px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* HOME */
+#home {
+    background-color: #071b3a;
+}
+
+#home h1 {
+    font-size: 45px;
+    color: #55b8ff;
+}
+
+#home p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* PROFILE IMAGE */
+.profile {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 5px solid #55b8ff;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+/* HEADINGS */
+h2 {
+    font-size: 35px;
+    color: #55b8ff;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #55b8ff;
+    margin-bottom: 10px;
+}
+
+/* ABOUT */
+#about p {
+    max-width: 800px;
+    font-size: 18px;
+}
+
+/* SKILLS */
+#skills ul {
+    list-style: none;
+}
+
+#skills li {
+    background-color: #102d55;
+    padding: 15px 30px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* EDUCATION */
+#education p {
+    font-size: 18px;
+    margin: 5px;
+}
+
+/* CONTACT */
+#contact p {
+    font-size: 18px;
+    margin: 5px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #041329;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 80px 5%;
+    }
+
+    .profile {
+        width: 180px;
+        height: 180px;
+    }
+}
